@@ -1,3 +1,13 @@
 ## Welcome to the SaatMaaris wiki!
 
-## ALL YOU NEED TO KNOW ABOUT NIGERIA
+## Latest Issues
+    
+ 
+***
+
+Bring back our girls
+Armsgate Scandals
+Bayelsa elections
+Shiite Killing
+Bokoharam
+
