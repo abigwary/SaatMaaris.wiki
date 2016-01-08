@@ -3,8 +3,9 @@
 ## Latest Issues
     
 # Bring back our girls
-# Armsgate Scandals
+# Nigerian Armsgate Scandals
 # Bayelsa elections
-# Shiite Killing
-# Bokoharam
+# Bokoharam Insurgency
+# Biafra uprising
+# IMF Boss visit
 
